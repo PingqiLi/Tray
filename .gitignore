@@ -1,0 +1,16 @@
+.build/
+build/
+local/
+.DS_Store
+*.xcuserstate
+xcuserdata/
+Config/Local.xcconfig
+Config/app-projects.json
+Config/portal.local.json
+Config/launch-adapters.local.json
+tray-update.json
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example

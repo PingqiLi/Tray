@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tray.local/schemas/deployment-v1.json",
+  "title": "Tray deployment protocol v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "appId",
+    "defaultMode",
+    "modes"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "appId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+([.-][a-z0-9]+)*$"
+    },
+    "defaultMode": {
+      "enum": [
+        "local",
+        "personal",
+        "public"
+      ]
+    },
+    "modes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "local",
+        "personal",
+        "public"
+      ],
+      "properties": {
+        "local": {
+          "$ref": "#/$defs/mode"
+        },
+        "personal": {
+          "$ref": "#/$defs/mode"
+        },
+        "public": {
+          "$ref": "#/$defs/mode"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "mode": {
+      "type": "object",
+      "required": [
+        "supported",
+        "authentication",
+        "dataScope"
+      ],
+      "properties": {
+        "supported": {
+          "type": "boolean"
+        },
+        "authentication": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dataScope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reason": {
+          "type": "string"
+        },
+        "origin": {
+          "type": "string",
+          "format": "uri"
+        },
+        "host": {
+          "type": "string"
+        },
+        "transport": {
+          "const": "tailscale-serve"
+        },
+        "authorization": {
+          "const": "owner-login"
+        },
+        "funnel": {
+          "const": false
+        },
+        "runtimeKind": {
+          "enum": [
+            "proxy",
+            "static",
+            "pool"
+          ]
+        },
+        "operationsDocument": {
+          "type": "string"
+        },
+        "runtimeHost": {
+          "type": "string"
+        },
+        "navigation": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "protocolVersion",
+            "manifest"
+          ],
+          "properties": {
+            "protocolVersion": {
+              "const": "1"
+            },
+            "manifest": {
+              "const": "tray-navigation.json"
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "transport": {
+                "const": "tailscale-serve"
+              }
+            },
+            "required": [
+              "transport"
+            ]
+          },
+          "then": {
+            "required": [
+              "origin",
+              "host",
+              "authorization",
+              "funnel",
+              "runtimeKind",
+              "operationsDocument",
+              "runtimeHost"
+            ],
+            "properties": {
+              "origin": {
+                "pattern": "^https://[a-z0-9-]+\\.[a-z0-9-]+\\.ts\\.net(:[0-9]+)?$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "supported": {
+                "const": false
+              }
+            },
+            "required": [
+              "supported"
+            ]
+          },
+          "then": {
+            "required": [
+              "reason"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

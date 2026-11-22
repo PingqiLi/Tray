@@ -1,0 +1,253 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tray.local/schemas/project-v1.json",
+  "title": "Tray project contract v1 (tray-project.json)",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schemaVersion",
+    "developmentProtocolVersion",
+    "appId",
+    "documents",
+    "brand",
+    "storage",
+    "release",
+    "sourceRoots"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "developmentProtocolVersion": {
+      "const": "1"
+    },
+    "appId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+([.-][a-z0-9]+)*$",
+      "maxLength": 100
+    },
+    "dataSchemaVersion": {
+      "type": [
+        "integer",
+        "string",
+        "null"
+      ]
+    },
+    "documents": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "brand",
+        "storage",
+        "operations"
+      ],
+      "properties": {
+        "brand": {
+          "type": "string",
+          "minLength": 1
+        },
+        "storage": {
+          "type": "string",
+          "minLength": 1
+        },
+        "operations": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "brand": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "source"
+      ],
+      "properties": {
+        "source": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "storage": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "entries"
+      ],
+      "properties": {
+        "profile": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entries": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "required": [
+              "name",
+              "host",
+              "location",
+              "role",
+              "access",
+              "recovery"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "host": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "location": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "role": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "access": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "recovery": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            }
+          }
+        }
+      }
+    },
+    "release": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "root",
+        "version",
+        "targets"
+      ],
+      "properties": {
+        "root": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9.-]*$"
+        },
+        "versionSource": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "targets": {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": true,
+            "required": [
+              "commands",
+              "artifacts"
+            ],
+            "properties": {
+              "cwd": {
+                "type": "string",
+                "minLength": 1
+              },
+              "environment": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string"
+                }
+              },
+              "commands": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "artifacts": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "requirements": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "sourceRoots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "deployment": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "manifest"
+      ],
+      "properties": {
+        "manifest": {
+          "type": "string",
+          "minLength": 1
+        },
+        "isolation": {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "protocolVersion",
+            "manifest",
+            "operations"
+          ],
+          "properties": {
+            "protocolVersion": {
+              "const": "1"
+            },
+            "manifest": {
+              "type": "string",
+              "minLength": 1
+            },
+            "operations": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    }
+  }
+}

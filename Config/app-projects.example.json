@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "apps": {
+    "local.codex-pool": {"directory": "~/Projects/codex-pool", "host": "Mac", "service": "org.tray.pool-personal"},
+    "local.guitar-daily": {"directory": "~/Projects/guitar-daily", "host": "Server", "service": "tray-personal-guitar"},
+    "local.shiguang": {"directory": "~/Projects/shiguang", "host": "Server", "service": "tray-personal-photos"},
+    "local.waylines": {"directory": "~/Projects/waylines", "host": "Server", "service": "tray-personal-waylines"}
+  }
+}

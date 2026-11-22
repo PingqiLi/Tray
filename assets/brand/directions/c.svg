@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 64 64" fill="none"><title>Tray — C</title>
+    <rect x="6" y="6" width="52" height="52" rx="12" fill="#EEE8DD"/>
+    <rect x="18" y="18" width="11" height="11" rx="3.2" fill="#536C65"/>
+    <rect x="34" y="18" width="11" height="11" rx="3.2" fill="#B88768"/>
+    <rect x="18" y="33" width="11" height="11" rx="3.2" fill="#879AA3"/>
+    <rect x="34" y="33" width="11" height="11" rx="3.2" fill="#C9B88B"/>
+    <path d="M15 49h33" stroke="#536C65" stroke-width="2.5" stroke-linecap="round"/></svg>

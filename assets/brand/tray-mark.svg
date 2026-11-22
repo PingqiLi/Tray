@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <title>Tray</title>
+  <g fill="#455D6B">
+    <rect x="18" y="21" width="8" height="11" rx="2.5" transform="rotate(-12 22 26.5)"/>
+    <rect x="28" y="16" width="9" height="16" rx="2.5"/>
+    <rect x="39" y="23" width="7" height="9" rx="2.5" transform="rotate(12 42.5 27.5)"/>
+    <path d="M16 34h8l2 4h12l2-4h8v7a5 5 0 0 1-5 5H21a5 5 0 0 1-5-5Z"/>
+  </g>
+</svg>

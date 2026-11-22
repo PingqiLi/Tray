@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "appId": "local.example",
+  "defaultMode": "personal",
+  "modes": {
+    "local": {
+      "supported": true,
+      "authentication": "回环地址 127.0.0.1 仅本机访问",
+      "dataScope": "storage/production/data（本机独立存储）"
+    },
+    "personal": {
+      "supported": true,
+      "authentication": "Tailscale Serve HTTPS + owner-login 身份白名单",
+      "dataScope": "宿主机持久化数据，多端共享同一后台",
+      "origin": "https://device.tail.ts.net:8448",
+      "host": "device.tail.ts.net",
+      "transport": "tailscale-serve",
+      "authorization": "owner-login",
+      "funnel": false,
+      "runtimeKind": "proxy",
+      "runtimeHost": "Ray",
+      "operationsDocument": "docs/operations.md",
+      "navigation": {
+        "protocolVersion": "1",
+        "manifest": "tray-navigation.json"
+      }
+    },
+    "public": {
+      "supported": false,
+      "authentication": "未开放",
+      "dataScope": "不适用",
+      "reason": "个人工具，仅限授权 tailnet 设备使用"
+    }
+  }
+}

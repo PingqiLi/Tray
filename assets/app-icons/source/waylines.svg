@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>行间</title>
+  <rect width="64" height="64" rx="17" fill="#34584F"/>
+  <circle cx="32" cy="32" r="15" stroke="#F7F5EF" stroke-width="3.5"/>
+  <path d="m41 23-6 12-12 6 6-12 12-6Z" fill="#F7F5EF"/>
+  <path d="m41 23-6 12-6-6 12-6Z" fill="#E6BF7A"/>
+  <circle cx="32" cy="32" r="2" fill="#34584F"/>
+</svg>

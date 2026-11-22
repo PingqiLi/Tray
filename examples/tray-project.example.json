@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "developmentProtocolVersion": "1",
+  "appId": "local.example",
+  "dataSchemaVersion": 1,
+  "documents": {
+    "brand": "docs/brand.md",
+    "storage": "docs/storage.md",
+    "operations": "docs/operations.md"
+  },
+  "brand": {
+    "source": "assets/brand/icon.svg"
+  },
+  "storage": {
+    "profile": "self-contained",
+    "entries": [
+      {
+        "name": "业务数据",
+        "host": "Mac",
+        "location": "storage/production/data",
+        "role": "SQLite 数据库与用户附件",
+        "access": "read-write",
+        "recovery": "执行 scripts/backup.sh 导出并在隔离目录演练恢复"
+      }
+    ]
+  },
+  "release": {
+    "root": "release",
+    "version": "1.0.0",
+    "versionSource": "package.json",
+    "targets": {
+      "web": {
+        "cwd": ".",
+        "commands": [
+          ["npm", "run", "build"]
+        ],
+        "artifacts": [
+          "dist"
+        ],
+        "requirements": [
+          "Node.js 20+"
+        ]
+      }
+    }
+  },
+  "sourceRoots": [
+    "src",
+    "assets/brand",
+    "docs",
+    "scripts",
+    "app.tray.json",
+    "tray-project.json",
+    "package.json",
+    "README.md",
+    ".gitignore"
+  ],
+  "deployment": {
+    "manifest": "tray-deployment.json",
+    "isolation": {
+      "protocolVersion": "1",
+      "manifest": "tray-update.json",
+      "operations": "docs/operations.md"
+    }
+  }
+}

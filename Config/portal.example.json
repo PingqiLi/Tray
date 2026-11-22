@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "remoteHost": {
+    "sshHost": "my-server-tailscale",
+    "isolationRegistry": "/var/lib/tray/isolation/registry.json",
+    "isolatedDeploy": "/var/lib/tray/isolation/isolated-deploy.py"
+  },
+  "apps": [
+    {
+      "id": "local.codex-pool",
+      "name": "Codex Pool",
+      "description": "订阅与额度，本机需在线",
+      "url": "https://mac.tail.ts.net:8443/",
+      "probeIP": "100.64.0.10",
+      "icon": "/icons/codex-pool.png",
+      "iconSource": "assets/app-icons/png/codex-pool-128.png",
+      "directory": "~/Projects/codex-pool",
+      "host": "Mac",
+      "service": "org.tray.pool-personal",
+      "collectInformation": true
+    },
+    {
+      "id": "local.guitar-daily",
+      "name": "Guitar Daily",
+      "description": "每日练习与谱库",
+      "url": "https://server.tail.ts.net:8443/",
+      "probeIP": "100.64.0.20",
+      "icon": "/icons/guitar-daily.png",
+      "iconSource": "assets/app-icons/png/guitar-daily-128.png",
+      "directory": "~/Projects/guitar-daily",
+      "host": "Server",
+      "service": "tray-personal-guitar",
+      "collectInformation": true
+    },
+    {
+      "id": "local.shiguang",
+      "name": "拾光",
+      "description": "浏览照片，整理生活片段",
+      "url": "https://server.tail.ts.net:8444/",
+      "probeIP": "100.64.0.20",
+      "icon": "/icons/shiguang.png",
+      "iconSource": "assets/app-icons/png/shiguang-128.png",
+      "directory": "~/Projects/shiguang",
+      "host": "Server",
+      "service": "tray-personal-photos",
+      "collectInformation": true
+    },
+    {
+      "id": "local.waylines",
+      "name": "行间",
+      "description": "旅行规划与手帐",
+      "url": "https://server.tail.ts.net:8445/",
+      "probeIP": "100.64.0.20",
+      "icon": "/icons/waylines.png",
+      "iconSource": "assets/app-icons/png/waylines-128.png",
+      "directory": "~/Projects/waylines",
+      "host": "Server",
+      "service": "tray-personal-waylines",
+      "collectInformation": true
+    }
+  ],
+  "services": [
+    {
+      "id": "local.tray-mail",
+      "name": "Tray Mail",
+      "description": "发信设置、应用接入与发送记录",
+      "detail": "由本机提供，需要主机在线。发信接口仅供授权应用调用；打开管理页不会发送邮件。",
+      "url": "https://mac.tail.ts.net:8447/",
+      "probeIP": "100.64.0.10",
+      "icon": "/icons/tray-mail.svg",
+      "iconSource": "assets/personal/portal/tray-mail.svg"
+    }
+  ]
+}

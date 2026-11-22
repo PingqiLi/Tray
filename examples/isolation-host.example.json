@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "lockRoot": "/var/lib/tray/isolation/locks",
+  "tailscale": "/usr/bin/tailscale",
+  "apps": {
+    "local.example": {
+      "root": "/var/lib/tray/apps/example",
+      "driver": "docker",
+      "service": "tray-personal-example",
+      "image": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+      "kind": "static",
+      "port": 18790,
+      "candidatePort": 19790,
+      "configTemplate": "/var/lib/tray/apps/example/settings/base.json",
+      "webRoot": "web",
+      "command": [
+        "python",
+        "-B",
+        "{release}/personal-access.py",
+        "run",
+        "--config",
+        "{config}"
+      ]
+    }
+  },
+  "protectedDocker": [],
+  "probes": []
+}

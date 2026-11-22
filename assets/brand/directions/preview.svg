@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="#FAF9F6"/><path d="M400 32v566M800 32v566" stroke="#E4E4DF"/><text x="48" y="60" fill="#202627" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="600">A</text><text x="48" y="88" fill="#717675" font-family="Helvetica,Arial,sans-serif" font-size="11" letter-spacing="1.5">MONOGRAM</text>
+      <svg x="52" y="113" width="296" height="296" viewBox="0 0 64 64" fill="none">
+    <defs>
+      <linearGradient id="a-bg" x2="0" y2="1"><stop stop-color="#343B3C"/><stop offset="1" stop-color="#202627"/></linearGradient>
+      <linearGradient id="a-mark" x2="0" y2="1"><stop stop-color="#DBE8CC"/><stop offset="1" stop-color="#ADC699"/></linearGradient>
+    </defs>
+    <rect x="6" y="6" width="52" height="52" rx="12" fill="url(#a-bg)"/>
+    <rect x="6.5" y="6.5" width="51" height="51" rx="11.5" stroke="#FFF" stroke-opacity=".08"/>
+    <path d="M17 21h30v5a5 5 0 0 1-5 5h-5v13a5 5 0 0 1-5 5h-5V31h-5a5 5 0 0 1-5-5Z" fill="#000" opacity=".2" transform="translate(0 1)"/>
+    <path d="M17 20h30v5a5 5 0 0 1-5 5h-5v13a5 5 0 0 1-5 5h-5V30h-5a5 5 0 0 1-5-5Z" fill="url(#a-mark)"/>
+    <path d="M19 21h26" stroke="#F2F7E9" stroke-opacity=".5" stroke-linecap="round"/></svg>
+      <text x="48" y="452" fill="#202627" font-family="Helvetica,Arial,sans-serif" font-size="16">A quiet, sculpted T.</text>
+      <rect x="32" y="488" width="336" height="105" rx="16" fill="#252B2D"/>
+      <svg x="65" y="524" width="32" height="32" viewBox="0 0 64 64" fill="none">
+    <defs>
+      <linearGradient id="a-bg" x2="0" y2="1"><stop stop-color="#343B3C"/><stop offset="1" stop-color="#202627"/></linearGradient>
+      <linearGradient id="a-mark" x2="0" y2="1"><stop stop-color="#DBE8CC"/><stop offset="1" stop-color="#ADC699"/></linearGradient>
+    </defs>
+    <rect x="6" y="6" width="52" height="52" rx="12" fill="url(#a-bg)"/>
+    <rect x="6.5" y="6.5" width="51" height="51" rx="11.5" stroke="#FFF" stroke-opacity=".08"/>
+    <path d="M17 21h30v5a5 5 0 0 1-5 5h-5v13a5 5 0 0 1-5 5h-5V31h-5a5 5 0 0 1-5-5Z" fill="#000" opacity=".2" transform="translate(0 1)"/>
+    <path d="M17 20h30v5a5 5 0 0 1-5 5h-5v13a5 5 0 0 1-5 5h-5V30h-5a5 5 0 0 1-5-5Z" fill="url(#a-mark)"/>
+    <path d="M19 21h26" stroke="#F2F7E9" stroke-opacity=".5" stroke-linecap="round"/></svg><svg x="148" y="508" width="64" height="64" viewBox="0 0 64 64" fill="none">
+    <defs>
+      <linearGradient id="a-bg" x2="0" y2="1"><stop stop-color="#343B3C"/><stop offset="1" stop-color="#202627"/></linearGradient>
+      <linearGradient id="a-mark" x2="0" y2="1"><stop stop-color="#DBE8CC"/><stop offset="1" stop-color="#ADC699"/></linearGradient>
+    </defs>
+    <rect x="6" y="6" width="52" height="52" rx="12" fill="url(#a-bg)"/>
+    <rect x="6.5" y="6.5" width="51" height="51" rx="11.5" stroke="#FFF" stroke-opacity=".08"/>
+    <path d="M17 21h30v5a5 5 0 0 1-5 5h-5v13a5 5 0 0 1-5 5h-5V31h-5a5 5 0 0 1-5-5Z" fill="#000" opacity=".2" transform="translate(0 1)"/>
+    <path d="M17 20h30v5a5 5 0 0 1-5 5h-5v13a5 5 0 0 1-5 5h-5V30h-5a5 5 0 0 1-5-5Z" fill="url(#a-mark)"/>
+    <path d="M19 21h26" stroke="#F2F7E9" stroke-opacity=".5" stroke-linecap="round"/></svg>
+      <text x="248" y="546" fill="#D5DBDD" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="500">Tray</text><text x="448" y="60" fill="#202627" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="600">B</text><text x="448" y="88" fill="#717675" font-family="Helvetica,Arial,sans-serif" font-size="11" letter-spacing="1.5">THE LITTLE TRAY</text>
+      <svg x="452" y="113" width="296" height="296" viewBox="0 0 64 64" fill="none">
+    <defs>
+      <linearGradient id="b-bg" x2="0" y2="1"><stop stop-color="#E7ECEE"/><stop offset="1" stop-color="#C6D1D8"/></linearGradient>
+      <linearGradient id="b-tray" x2="0" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#E4E8EB"/></linearGradient>
+      <linearGradient id="b-blue" x2="0" y2="1"><stop stop-color="#8FB4C8"/><stop offset="1" stop-color="#4D819F"/></linearGradient>
+      <linearGradient id="b-red" x2="0" y2="1"><stop stop-color="#EAB38F"/><stop offset="1" stop-color="#CC8865"/></linearGradient>
+      <linearGradient id="b-green" x2="0" y2="1"><stop stop-color="#B4C5AC"/><stop offset="1" stop-color="#7A9A78"/></linearGradient>
+      <filter id="b-shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.2"/></filter>
+    </defs>
+    <rect x="6" y="6" width="52" height="52" rx="12" fill="url(#b-bg)"/>
+    <rect x="6.5" y="6.5" width="51" height="51" rx="11.5" stroke="#FFF" stroke-opacity=".6"/>
+    <ellipse cx="32" cy="46.5" rx="17" ry="3" fill="#455D6B" opacity=".24" filter="url(#b-shadow)"/>
+    <path d="m16 33 5-5h22l5 5v9a5 5 0 0 1-5 5H21a5 5 0 0 1-5-5Z" fill="#99ABB6"/>
+    <path d="m18 33 4-3h20l4 3-3 5H21Z" fill="#687D8B"/>
+    <g transform="rotate(-12 24 27)"><rect x="18.5" y="20.5" width="13" height="15" rx="3.5" fill="#445D6B" opacity=".15"/><rect x="18" y="19" width="13" height="15" rx="3.5" fill="url(#b-blue)"/><rect x="18.5" y="19.5" width="12" height="14" rx="3" stroke="#FFF" stroke-opacity=".45"/></g>
+    <g transform="rotate(12 41 28)"><rect x="34" y="22" width="12" height="13" rx="3.5" fill="url(#b-green)"/><rect x="34.5" y="22.5" width="11" height="12" rx="3" stroke="#FFF" stroke-opacity=".45"/></g>
+    <rect x="26" y="16" width="13" height="17" rx="3.5" fill="#445D6B" opacity=".12"/>
+    <rect x="25.5" y="15" width="13" height="17" rx="3.5" fill="url(#b-red)"/>
+    <rect x="26" y="15.5" width="12" height="16" rx="3" stroke="#FFF" stroke-opacity=".5"/>
+    <path d="M16 33h8l2 4h12l2-4h8v8a5 5 0 0 1-5 5H21a5 5 0 0 1-5-5Z" fill="url(#b-tray)"/>
+    <path d="M17 33.5h6.7l2 4h12.6l2-4H47" stroke="#FFF" stroke-width=".8" stroke-linejoin="round"/>
+    <path d="M29 42h6" stroke="#AFBBC2" stroke-width="1.5" stroke-linecap="round"/></svg>
+      <text x="448" y="452" fill="#202627" font-family="Helvetica,Arial,sans-serif" font-size="16">Your apps, gathered in one place.</text>
+      <rect x="432" y="488" width="336" height="105" rx="16" fill="#252B2D"/>
+      <svg x="465" y="524" width="32" height="32" viewBox="0 0 64 64" fill="none">
+    <defs>
+      <linearGradient id="b-bg" x2="0" y2="1"><stop stop-color="#E7ECEE"/><stop offset="1" stop-color="#C6D1D8"/></linearGradient>
+      <linearGradient id="b-tray" x2="0" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#E4E8EB"/></linearGradient>
+      <linearGradient id="b-blue" x2="0" y2="1"><stop stop-color="#8FB4C8"/><stop offset="1" stop-color="#4D819F"/></linearGradient>
+      <linearGradient id="b-red" x2="0" y2="1"><stop stop-color="#EAB38F"/><stop offset="1" stop-color="#CC8865"/></linearGradient>
+      <linearGradient id="b-green" x2="0" y2="1"><stop stop-color="#B4C5AC"/><stop offset="1" stop-color="#7A9A78"/></linearGradient>
+      <filter id="b-shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.2"/></filter>
+    </defs>
+    <rect x="6" y="6" width="52" height="52" rx="12" fill="url(#b-bg)"/>
+    <rect x="6.5" y="6.5" width="51" height="51" rx="11.5" stroke="#FFF" stroke-opacity=".6"/>
+    <ellipse cx="32" cy="46.5" rx="17" ry="3" fill="#455D6B" opacity=".24" filter="url(#b-shadow)"/>
+    <path d="m16 33 5-5h22l5 5v9a5 5 0 0 1-5 5H21a5 5 0 0 1-5-5Z" fill="#99ABB6"/>
+    <path d="m18 33 4-3h20l4 3-3 5H21Z" fill="#687D8B"/>
+    <g transform="rotate(-12 24 27)"><rect x="18.5" y="20.5" width="13" height="15" rx="3.5" fill="#445D6B" opacity=".15"/><rect x="18" y="19" width="13" height="15" rx="3.5" fill="url(#b-blue)"/><rect x="18.5" y="19.5" width="12" height="14" rx="3" stroke="#FFF" stroke-opacity=".45"/></g>
+    <g transform="rotate(12 41 28)"><rect x="34" y="22" width="12" height="13" rx="3.5" fill="url(#b-green)"/><rect x="34.5" y="22.5" width="11" height="12" rx="3" stroke="#FFF" stroke-opacity=".45"/></g>
+    <rect x="26" y="16" width="13" height="17" rx="3.5" fill="#445D6B" opacity=".12"/>
+    <rect x="25.5" y="15" width="13" height="17" rx="3.5" fill="url(#b-red)"/>
+    <rect x="26" y="15.5" width="12" height="16" rx="3" stroke="#FFF" stroke-opacity=".5"/>
+    <path d="M16 33h8l2 4h12l2-4h8v8a5 5 0 0 1-5 5H21a5 5 0 0 1-5-5Z" fill="url(#b-tray)"/>
+    <path d="M17 33.5h6.7l2 4h12.6l2-4H47" stroke="#FFF" stroke-width=".8" stroke-linejoin="round"/>
+    <path d="M29 42h6" stroke="#AFBBC2" stroke-width="1.5" stroke-linecap="round"/></svg><svg x="548" y="508" width="64" height="64" viewBox="0 0 64 64" fill="none">
+    <defs>
+      <linearGradient id="b-bg" x2="0" y2="1"><stop stop-color="#E7ECEE"/><stop offset="1" stop-color="#C6D1D8"/></linearGradient>
+      <linearGradient id="b-tray" x2="0" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#E4E8EB"/></linearGradient>
+      <linearGradient id="b-blue" x2="0" y2="1"><stop stop-color="#8FB4C8"/><stop offset="1" stop-color="#4D819F"/></linearGradient>
+      <linearGradient id="b-red" x2="0" y2="1"><stop stop-color="#EAB38F"/><stop offset="1" stop-color="#CC8865"/></linearGradient>
+      <linearGradient id="b-green" x2="0" y2="1"><stop stop-color="#B4C5AC"/><stop offset="1" stop-color="#7A9A78"/></linearGradient>
+      <filter id="b-shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.2"/></filter>
+    </defs>
+    <rect x="6" y="6" width="52" height="52" rx="12" fill="url(#b-bg)"/>
+    <rect x="6.5" y="6.5" width="51" height="51" rx="11.5" stroke="#FFF" stroke-opacity=".6"/>
+    <ellipse cx="32" cy="46.5" rx="17" ry="3" fill="#455D6B" opacity=".24" filter="url(#b-shadow)"/>
+    <path d="m16 33 5-5h22l5 5v9a5 5 0 0 1-5 5H21a5 5 0 0 1-5-5Z" fill="#99ABB6"/>
+    <path d="m18 33 4-3h20l4 3-3 5H21Z" fill="#687D8B"/>
+    <g transform="rotate(-12 24 27)"><rect x="18.5" y="20.5" width="13" height="15" rx="3.5" fill="#445D6B" opacity=".15"/><rect x="18" y="19" width="13" height="15" rx="3.5" fill="url(#b-blue)"/><rect x="18.5" y="19.5" width="12" height="14" rx="3" stroke="#FFF" stroke-opacity=".45"/></g>
+    <g transform="rotate(12 41 28)"><rect x="34" y="22" width="12" height="13" rx="3.5" fill="url(#b-green)"/><rect x="34.5" y="22.5" width="11" height="12" rx="3" stroke="#FFF" stroke-opacity=".45"/></g>
+    <rect x="26" y="16" width="13" height="17" rx="3.5" fill="#445D6B" opacity=".12"/>
+    <rect x="25.5" y="15" width="13" height="17" rx="3.5" fill="url(#b-red)"/>
+    <rect x="26" y="15.5" width="12" height="16" rx="3" stroke="#FFF" stroke-opacity=".5"/>
+    <path d="M16 33h8l2 4h12l2-4h8v8a5 5 0 0 1-5 5H21a5 5 0 0 1-5-5Z" fill="url(#b-tray)"/>
+    <path d="M17 33.5h6.7l2 4h12.6l2-4H47" stroke="#FFF" stroke-width=".8" stroke-linejoin="round"/>
+    <path d="M29 42h6" stroke="#AFBBC2" stroke-width="1.5" stroke-linecap="round"/></svg>
+      <text x="648" y="546" fill="#D5DBDD" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="500">Tray</text><text x="848" y="60" fill="#202627" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="600">C</text><text x="848" y="88" fill="#717675" font-family="Helvetica,Arial,sans-serif" font-size="11" letter-spacing="1.5">APP SHELF</text>
+      <svg x="852" y="113" width="296" height="296" viewBox="0 0 64 64" fill="none">
+    <rect x="6" y="6" width="52" height="52" rx="12" fill="#EEE8DD"/>
+    <rect x="18" y="18" width="11" height="11" rx="3.2" fill="#536C65"/>
+    <rect x="34" y="18" width="11" height="11" rx="3.2" fill="#B88768"/>
+    <rect x="18" y="33" width="11" height="11" rx="3.2" fill="#879AA3"/>
+    <rect x="34" y="33" width="11" height="11" rx="3.2" fill="#C9B88B"/>
+    <path d="M15 49h33" stroke="#536C65" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <text x="848" y="452" fill="#202627" font-family="Helvetica,Arial,sans-serif" font-size="16">Simple shapes. One familiar home.</text>
+      <rect x="832" y="488" width="336" height="105" rx="16" fill="#252B2D"/>
+      <svg x="865" y="524" width="32" height="32" viewBox="0 0 64 64" fill="none">
+    <rect x="6" y="6" width="52" height="52" rx="12" fill="#EEE8DD"/>
+    <rect x="18" y="18" width="11" height="11" rx="3.2" fill="#536C65"/>
+    <rect x="34" y="18" width="11" height="11" rx="3.2" fill="#B88768"/>
+    <rect x="18" y="33" width="11" height="11" rx="3.2" fill="#879AA3"/>
+    <rect x="34" y="33" width="11" height="11" rx="3.2" fill="#C9B88B"/>
+    <path d="M15 49h33" stroke="#536C65" stroke-width="2.5" stroke-linecap="round"/></svg><svg x="948" y="508" width="64" height="64" viewBox="0 0 64 64" fill="none">
+    <rect x="6" y="6" width="52" height="52" rx="12" fill="#EEE8DD"/>
+    <rect x="18" y="18" width="11" height="11" rx="3.2" fill="#536C65"/>
+    <rect x="34" y="18" width="11" height="11" rx="3.2" fill="#B88768"/>
+    <rect x="18" y="33" width="11" height="11" rx="3.2" fill="#879AA3"/>
+    <rect x="34" y="33" width="11" height="11" rx="3.2" fill="#C9B88B"/>
+    <path d="M15 49h33" stroke="#536C65" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <text x="1048" y="546" fill="#D5DBDD" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="500">Tray</text></svg>

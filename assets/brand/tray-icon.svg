@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 64 64" fill="none"><title>Tray — personal apps, gathered</title>
+    <defs>
+      <linearGradient id="b-bg" x2="0" y2="1"><stop stop-color="#E7ECEE"/><stop offset="1" stop-color="#C6D1D8"/></linearGradient>
+      <linearGradient id="b-tray" x2="0" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#E4E8EB"/></linearGradient>
+      <linearGradient id="b-blue" x2="0" y2="1"><stop stop-color="#8FB4C8"/><stop offset="1" stop-color="#4D819F"/></linearGradient>
+      <linearGradient id="b-red" x2="0" y2="1"><stop stop-color="#EAB38F"/><stop offset="1" stop-color="#CC8865"/></linearGradient>
+      <linearGradient id="b-green" x2="0" y2="1"><stop stop-color="#B4C5AC"/><stop offset="1" stop-color="#7A9A78"/></linearGradient>
+      <filter id="b-shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.2"/></filter>
+    </defs>
+    <rect x="6" y="6" width="52" height="52" rx="12" fill="url(#b-bg)"/>
+    <rect x="6.5" y="6.5" width="51" height="51" rx="11.5" stroke="#FFF" stroke-opacity=".6"/>
+    <ellipse cx="32" cy="46.5" rx="17" ry="3" fill="#455D6B" opacity=".24" filter="url(#b-shadow)"/>
+    <path d="m16 33 5-5h22l5 5v9a5 5 0 0 1-5 5H21a5 5 0 0 1-5-5Z" fill="#99ABB6"/>
+    <path d="m18 33 4-3h20l4 3-3 5H21Z" fill="#687D8B"/>
+    <g transform="rotate(-12 24 27)"><rect x="18.5" y="20.5" width="13" height="15" rx="3.5" fill="#445D6B" opacity=".15"/><rect x="18" y="19" width="13" height="15" rx="3.5" fill="url(#b-blue)"/><rect x="18.5" y="19.5" width="12" height="14" rx="3" stroke="#FFF" stroke-opacity=".45"/></g>
+    <g transform="rotate(12 41 28)"><rect x="34" y="22" width="12" height="13" rx="3.5" fill="url(#b-green)"/><rect x="34.5" y="22.5" width="11" height="12" rx="3" stroke="#FFF" stroke-opacity=".45"/></g>
+    <rect x="26" y="16" width="13" height="17" rx="3.5" fill="#445D6B" opacity=".12"/>
+    <rect x="25.5" y="15" width="13" height="17" rx="3.5" fill="url(#b-red)"/>
+    <rect x="26" y="15.5" width="12" height="16" rx="3" stroke="#FFF" stroke-opacity=".5"/>
+    <path d="M16 33h8l2 4h12l2-4h8v8a5 5 0 0 1-5 5H21a5 5 0 0 1-5-5Z" fill="url(#b-tray)"/>
+    <path d="M17 33.5h6.7l2 4h12.6l2-4H47" stroke="#FFF" stroke-width=".8" stroke-linejoin="round"/>
+    <path d="M29 42h6" stroke="#AFBBC2" stroke-width="1.5" stroke-linecap="round"/></svg>

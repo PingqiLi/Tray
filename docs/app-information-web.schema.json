@@ -1,0 +1,246 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Tray personal web information snapshot v1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "apps"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "apps": {
+      "type": "object",
+      "maxProperties": 100,
+      "additionalProperties": {
+        "$ref": "#/$defs/information"
+      }
+    }
+  },
+  "$defs": {
+    "repository": {
+      "type": "object",
+      "properties": {
+        "webURL": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "branch": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-fA-F0-9]{7,64}$"
+        },
+        "workingTree": {
+          "enum": [
+            "clean",
+            "dirty",
+            "unavailable"
+          ]
+        },
+        "checkedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "problem": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "linkedLocally": {
+          "const": true
+        }
+      },
+      "anyOf": [
+        {
+          "required": [
+            "webURL"
+          ]
+        },
+        {
+          "required": [
+            "linkedLocally"
+          ]
+        }
+      ],
+      "not": {
+        "required": [
+          "localPath"
+        ]
+      }
+    },
+    "project": {
+      "type": "object",
+      "required": [
+        "state"
+      ],
+      "properties": {
+        "state": {
+          "enum": [
+            "unknown",
+            "development",
+            "maintenance",
+            "paused"
+          ]
+        },
+        "repository": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/repository"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "development"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "repository"
+            ],
+            "properties": {
+              "repository": {
+                "$ref": "#/$defs/repository"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "deployment": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "mode",
+        "environment",
+        "host",
+        "runtime",
+        "launch"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+([.-][a-z0-9]+)*$"
+        },
+        "name": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "mode": {
+          "enum": [
+            "local",
+            "personal",
+            "public"
+          ]
+        },
+        "environment": {
+          "enum": [
+            "unknown",
+            "development",
+            "staging",
+            "production"
+          ]
+        },
+        "host": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "runtime": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "component": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "version": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "recordState": {
+          "enum": [
+            "deployed",
+            "running",
+            "stopped",
+            "unknown"
+          ]
+        },
+        "observedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "launch": {
+          "type": "object",
+          "required": [
+            "kind",
+            "value"
+          ],
+          "properties": {
+            "kind": {
+              "enum": [
+                "url",
+                "bundleID"
+              ]
+            },
+            "value": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          }
+        },
+        "dependencies": {
+          "type": "array",
+          "maxItems": 12,
+          "items": {
+            "type": "string",
+            "maxLength": 200
+          }
+        },
+        "sourceRevision": {
+          "type": "string",
+          "pattern": "^[a-fA-F0-9]{7,64}$"
+        }
+      }
+    },
+    "information": {
+      "type": "object",
+      "required": [
+        "schemaVersion",
+        "project",
+        "deployments"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "project": {
+          "$ref": "#/$defs/project"
+        },
+        "deployments": {
+          "type": "array",
+          "maxItems": 16,
+          "items": {
+            "$ref": "#/$defs/deployment"
+          }
+        },
+        "collectedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 64 64" fill="none"><title>Tray — A</title>
+    <defs>
+      <linearGradient id="a-bg" x2="0" y2="1"><stop stop-color="#343B3C"/><stop offset="1" stop-color="#202627"/></linearGradient>
+      <linearGradient id="a-mark" x2="0" y2="1"><stop stop-color="#DBE8CC"/><stop offset="1" stop-color="#ADC699"/></linearGradient>
+    </defs>
+    <rect x="6" y="6" width="52" height="52" rx="12" fill="url(#a-bg)"/>
+    <rect x="6.5" y="6.5" width="51" height="51" rx="11.5" stroke="#FFF" stroke-opacity=".08"/>
+    <path d="M17 21h30v5a5 5 0 0 1-5 5h-5v13a5 5 0 0 1-5 5h-5V31h-5a5 5 0 0 1-5-5Z" fill="#000" opacity=".2" transform="translate(0 1)"/>
+    <path d="M17 20h30v5a5 5 0 0 1-5 5h-5v13a5 5 0 0 1-5 5h-5V30h-5a5 5 0 0 1-5-5Z" fill="url(#a-mark)"/>
+    <path d="M19 21h26" stroke="#F2F7E9" stroke-opacity=".5" stroke-linecap="round"/></svg>

@@ -1,0 +1,8 @@
+MACOSX_DEPLOYMENT_TARGET = 14.0
+SWIFT_VERSION = 6.0
+CODE_SIGN_STYLE = Automatic
+ENABLE_HARDENED_RUNTIME = YES
+ENABLE_USER_SCRIPT_SANDBOXING = YES
+TRAY_APP_GROUP = $(DEVELOPMENT_TEAM).local.tray
+// Copy Local.xcconfig.example to Local.xcconfig and set your actual team ID.
+#include? "Local.xcconfig"

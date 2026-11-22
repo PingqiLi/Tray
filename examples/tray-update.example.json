@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "appId": "local.example",
+  "scope": "single-app",
+  "sharedRuntime": false,
+  "sshHost": "my-server-tailscale",
+  "hostTool": "/var/lib/tray/isolation/isolated-deploy.py",
+  "hostRegistry": "/var/lib/tray/isolation/registry.json"
+}

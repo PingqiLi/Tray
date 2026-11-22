@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "hostName": "HomeServer",
+  "connections": [
+    ["my-server-tailscale"],
+    ["-o", "HostName=192.0.2.10", "my-server-tailscale"]
+  ],
+  "gatewayControlScript": "/var/lib/tray/isolation/gateway-control.py",
+  "gatewayWorkers": {
+    "tray-personal-example": "local.example-web"
+  },
+  "adapters": [
+    {
+      "appId": "local.example-local",
+      "launchURL": "http://127.0.0.1:8787/",
+      "healthURL": "http://127.0.0.1:8787/api/health",
+      "containers": ["example-service"],
+      "tunnelForward": "127.0.0.1:8787:127.0.0.1:8789",
+      "requiresJSONHealth": true
+    },
+    {
+      "appId": "local.example-web",
+      "launchURL": "https://server.tail.ts.net:8445/",
+      "healthURL": "https://server.tail.ts.net:8445/",
+      "containers": ["tray-personal-example"],
+      "requiresJSONHealth": false
+    }
+  ]
+}

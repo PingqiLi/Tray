@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "appId": "local.example",
+  "homeURL": "https://device.tail.ts.net/",
+  "viewportSelectors": []
+}

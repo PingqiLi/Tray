@@ -1,0 +1,9 @@
+{
+  "kind": "static",
+  "origin": "https://device.tail.ts.net:8443",
+  "port": 18790,
+  "allowedUsers": [
+    "your-login@example.com"
+  ],
+  "root": "/unused-until-release-selected"
+}

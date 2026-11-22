@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tray.local/schemas/update-isolation-v1.json",
+  "title": "Tray single-app update declaration v1 (tray-update.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "appId",
+    "scope",
+    "sharedRuntime",
+    "hostRegistry"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "appId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+([.-][a-z0-9]+)*$",
+      "maxLength": 100
+    },
+    "scope": {
+      "const": "single-app"
+    },
+    "sharedRuntime": {
+      "const": false
+    },
+    "sshHost": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[A-Za-z0-9-]+$"
+    },
+    "hostTool": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hostRegistry": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "sshHost": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "sshHost"
+        ]
+      },
+      "then": {
+        "required": [
+          "hostTool"
+        ]
+      }
+    }
+  ]
+}

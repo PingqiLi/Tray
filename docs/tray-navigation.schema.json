@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tray.local/schemas/navigation-v1.json",
+  "title": "Tray navigation v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "appId",
+    "homeURL"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "appId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+([.-][a-z0-9]+)*$"
+    },
+    "homeURL": {
+      "type": "string",
+      "format": "uri"
+    },
+    "viewportSelectors": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "string",
+        "pattern": "^[.#][A-Za-z][A-Za-z0-9_-]*$"
+      }
+    }
+  }
+}

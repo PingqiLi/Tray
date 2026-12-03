@@ -64,7 +64,7 @@ build/preview/Tray.app/Contents/MacOS/Tray --render-previews build/previews
 
 - **L1（最小入口注册）**：仅需 `app.tray.json` 与 `trayctl validate/register`，见 [注册协议 v1](docs/registration-protocol.md)。
 - **L2（完整开发契约）**：补齐品牌色卡与圆角图标规范、`release/` 与 `storage/` 隔离、`tray-project.json` 与 `scripts/tray-contract.py`，见 [应用开发协议 v1](docs/app-development-protocol.md)。
-- **L3（多端门户、统一导航与隔离更新）**：补齐 `tray-deployment.json`、`tray-navigation.json`、`tray-update.json` 与个人门户配置登记，见 [部署协议 v1](docs/app-deployment-protocol.md)、[导航协议 v1](docs/app-navigation-protocol.md) 与 [更新隔离协议 v1](docs/update-isolation-protocol.md)。
+- **L3（多端门户、可选导航与隔离更新）**：补齐 `tray-deployment.json`、`tray-update.json` 与个人门户配置登记，见 [部署协议 v1](docs/app-deployment-protocol.md)、[导航协议 v1](docs/app-navigation-protocol.md) 与 [更新隔离协议 v1](docs/update-isolation-protocol.md)。
 
 最小接入只需在项目根放入 `app.tray.json`，不需要链接 Tray SDK 或调整业务代码：
 
@@ -132,6 +132,6 @@ Tailscale 统一入口提供带应用图标、连接状态和手机布局的管�
 
 支持单 app 独立发布与回退。每个项目使用固定身份的 `tray-update.py`，候选失败不切换，切换后失败只回退目标 app；其他 app 和 Tray 保持运行。见 [更新隔离协议](docs/update-isolation-protocol.md) 与 [更新隔离说明](docs/update-isolation.md)。
 
-Web 应用的统一返回入口见 [应用导航协议 v1](docs/app-navigation-protocol.md)，声明格式见 [导航 schema](docs/tray-navigation.schema.json)。
+Web 应用可选的“返回 Tray”链接见 [应用导航协议 v1](docs/app-navigation-protocol.md)，声明格式见 [导航 schema](docs/tray-navigation.schema.json)。
 
 启动恢复的边界和机制见 [个人应用启动恢复](docs/app-launch-recovery.md)。

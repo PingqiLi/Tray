@@ -19,11 +19,7 @@
       "funnel": false,
       "runtimeKind": "proxy",
       "runtimeHost": "Ray",
-      "operationsDocument": "docs/operations.md",
-      "navigation": {
-        "protocolVersion": "1",
-        "manifest": "tray-navigation.json"
-      }
+      "operationsDocument": "docs/operations.md"
     },
     "public": {
       "supported": false,

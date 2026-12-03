@@ -12,7 +12,7 @@ Tray 接入不要求链接任何 SDK，也不改变应用内部业务架构；�
 | --- | --- | --- | --- |
 | **L1：最小入口注册** | 只想把应用加入 macOS 原生 Tray 列表与小组件 | `app.tray.json`（含图标与真实入口） | **否** |
 | **L2：完整开发契约** | 由 AI agent 规范开发、维护品牌/存储/发布/恢复的应用 | L1 + `tray-project.json` + 品牌/存储/运维文档 + `scripts/tray-contract.py` | **否** |
-| **L3：多端门户与隔离更新** | 需要通过 Tailscale 个人门户（含手机）访问、提供“返回 Tray”导航、支持单应用隔离发布与资料展示 | L2 + `tray-deployment.json` + `tray-navigation.json` + `tray-update.json` + 对应脚本 + 宿主机私有登记 | **仅改本地配置**（在被 Git 忽略的 `local/portal.json` 中登记并重新构建门户，无需修改开源源码） |
+| **L3：多端门户与隔离更新** | 需要通过 Tailscale 个人门户（含手机）访问、支持单应用隔离发布与资料展示 | L2 + `tray-deployment.json` + `tray-update.json` + 对应脚本 + 宿主机私有登记 | **仅改本地配置**（在被 Git 忽略的 `local/portal.json` 中登记并重新构建门户，无需修改开源源码） |
 
 ---
 
@@ -25,7 +25,7 @@ Tray 接入不要求链接任何 SDK，也不改变应用内部业务架构；�
 | L2 | [应用开发协议 v1](app-development-protocol.md) | `tray-project.json` | 应用仓库根 | [tray-project.schema.json](tray-project.schema.json) | [tray-project.example.json](../examples/tray-project.example.json) | `python3 scripts/tray-contract.py check` |
 | L3 | [部署协议 v1](app-deployment-protocol.md) | `tray-deployment.json` | 应用仓库根 | [tray-deployment.schema.json](tray-deployment.schema.json) | [tray-deployment.example.json](../examples/tray-deployment.example.json) | `python3 scripts/personal-access.py check` |
 | L3 | [部署协议 v1](app-deployment-protocol.md) | `gateway.json`（私有运行配置，不入 Git） | 宿主机/部署根私有目录 | [tray-personal-gateway.schema.json](tray-personal-gateway.schema.json) | [isolation-runtime.example.json](../examples/isolation-runtime.example.json) | `personal-access.py run/enable` 启动前校验 |
-| L3 | [应用导航协议 v1](app-navigation-protocol.md) | `tray-navigation.json` | 应用仓库根（发布包随带） | [tray-navigation.schema.json](tray-navigation.schema.json) | [tray-navigation.example.json](../examples/tray-navigation.example.json) | `python3 scripts/tray_navigation.py check --config tray-navigation.json` |
+| L3（可选） | [应用导航协议 v1](app-navigation-protocol.md) | `tray-navigation.json` | 应用仓库根（发布包随带） | [tray-navigation.schema.json](tray-navigation.schema.json) | [tray-navigation.example.json](../examples/tray-navigation.example.json) | `python3 scripts/tray_navigation.py check --config tray-navigation.json` |
 | L3 | [单应用更新隔离协议 v1](update-isolation-protocol.md) | `tray-update.json` | 应用仓库根 | [tray-update.schema.json](tray-update.schema.json) | [tray-update.example.json](../examples/tray-update.example.json) | `tray-contract.py check` 与 `tray-update.py check` |
 | L3 | [更新隔离落地](update-isolation.md) | 主机私有 `registry.json`（运维控制面，不入应用包） | 宿主机私有运维目录 | — | [isolation-host.example.json](../examples/isolation-host.example.json) | 宿主机 `isolated-deploy.py` 校验 |
 
@@ -87,17 +87,16 @@ Tray 接入不要求链接任何 SDK，也不改变应用内部业务架构；�
      python3 scripts/tray-contract.py prepare --target <目标名>
      ```
 
-### L3：个人多端部署、统一导航与隔离更新
+### L3：个人多端部署、可选导航与隔离更新
 
 在 L2 基础上完成**应用仓库侧**、**宿主机侧**与 **Tray 仓库侧**三步：
 
 #### 1. 应用仓库侧
 - **部署声明**：编写 `tray-deployment.json`（参见 [app-deployment-protocol.md](app-deployment-protocol.md) 与 [tray-deployment.example.json](../examples/tray-deployment.example.json)），完整声明 `local` / `personal` / `public` 三种模式。
-- **返回导航（Web 应用）**：编写 `tray-navigation.json`（参见 [app-navigation-protocol.md](app-navigation-protocol.md) 与 [tray-navigation.example.json](../examples/tray-navigation.example.json)），并在 `tray-deployment.json` 的 `modes.personal.navigation` 中引用；复制 `tools/tray_navigation.py` 与 `tools/tray-navigation.js` 到 `scripts/`。
+- **可选的返回导航**：编写 `tray-navigation.json`（参见 [app-navigation-protocol.md](app-navigation-protocol.md) 与 [tray-navigation.example.json](../examples/tray-navigation.example.json)），并在 `tray-deployment.json` 的 `modes.personal.navigation` 中引用；复制 `tools/tray_navigation.py` 与 `tools/tray-navigation.js` 到 `scripts/`。启用时运行 `python3 scripts/tray_navigation.py check --config tray-navigation.json`。
 - **更新隔离**：编写 `tray-update.json`（参见 [update-isolation-protocol.md](update-isolation-protocol.md) 与 [tray-update.example.json](../examples/tray-update.example.json)），并在 `tray-project.json` 的 `deployment.isolation` 中引用；复制 `tools/personal-access.py`、`tools/app-update.py`（改名为 `scripts/tray-update.py`）和 `tools/isolated-deploy.py` 到 `scripts/`。
 - **离线验证**：
   ```sh
-  python3 scripts/tray_navigation.py check --config tray-navigation.json
   python3 scripts/personal-access.py check --manifest tray-deployment.json
   python3 scripts/tray-contract.py check
   ```
@@ -150,6 +149,6 @@ Tray 接入不要求链接任何 SDK，也不改变应用内部业务架构；�
 
 > 按 Tray 应用开发协议创建和交付本项目，总指南见 `<TRAY_ROOT>/docs/integration-guide.md`（L2），细则见同目录 `app-development-protocol.md` 与 `registration-protocol.md`。交付独立品牌色卡、设计风格与圆角矩形母版图标（圆角比例 17/64，透明四角）；默认在项目根使用 `release/<版本>/` 与 `storage/<环境>/`（隔离开发与正式数据，平台不允许时记录实际位置与替代方案）；提供 `docs/brand.md`、`docs/storage.md`、`docs/operations.md`、`app.tray.json`、`tray-project.json`（符合 `docs/tray-project.schema.json`），并复制 `tools/app-contract.py` 为 `scripts/tray-contract.py`。确保 `trayctl validate` 与 `python3 scripts/tray-contract.py check` 通过，必要时执行 `prepare` 准备候选包。不得提交运行数据或凭据，不得直接写 Tray 注册表；如实区分静态检查、候选构建、部署与真机验收结果。
 
-### 模板 C：L3 完整接入（含个人多端访问、返回导航与单应用隔离更新）
+### 模板 C：L3 完整接入（含个人多端访问、可选返回导航与单应用隔离更新）
 
-> 按 `<TRAY_ROOT>/docs/integration-guide.md` 的 L3 要求完整接入本项目：除 L2 交付外，补齐 `tray-deployment.json`（声明 local/personal/public）、`tray-navigation.json`（Web 应用提供固定目标“返回 Tray”链接）与 `tray-update.json`（单应用隔离更新），按对照表将参考脚本复制到本项目 `scripts/` 并通过全部离线校验（`tray_navigation.py check`、`personal-access.py check`、`tray-contract.py check`）。部署与宿主机登记仅在明确授权下执行，且只能操作本 `appId`；禁止 `tailscale serve reset`、禁止开启 Funnel、禁止影响其他应用和 Tray。如需要上线至 Tray 个人网页门户与资料视图，请按总指南第四节“Tray 本地配置登记”清单同步更新 `local/portal.json` 并单独汇报未执行的真机验收项。
+> 按 `<TRAY_ROOT>/docs/integration-guide.md` 的 L3 要求完整接入本项目：除 L2 交付外，补齐 `tray-deployment.json`（声明 local/personal/public）与 `tray-update.json`（单应用隔离更新），按对照表将参考脚本复制到本项目 `scripts/` 并通过全部离线校验（`personal-access.py check`、`tray-contract.py check`）。部署与宿主机登记仅在明确授权下执行，且只能操作本 `appId`；禁止 `tailscale serve reset`、禁止开启 Funnel、禁止影响其他应用和 Tray。如需要上线至 Tray 个人网页门户与资料视图，请按总指南第四节“Tray 本地配置登记”清单同步更新 `local/portal.json` 并单独汇报未执行的真机验收项。
